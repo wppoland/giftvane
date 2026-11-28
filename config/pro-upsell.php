@@ -27,8 +27,8 @@ return [
             'pl' => ['title' => 'Własna kwota', 'desc' => 'Klient wpisuje kwotę karty w granicach min/max ustawionych dla produktu lub sklepu.'],
         ],
         [
-            'en' => ['title' => 'Scheduled delivery', 'desc' => 'Choose the date the code is sent, PRO issues the card and emails it on that day via daily cron.'],
-            'pl' => ['title' => 'Zaplanowana dostawa', 'desc' => 'Wybierz datę wysłania kodu, PRO wystawia kartę i wysyła e-mail dopiero w wybranym dniu.'],
+            'en' => ['title' => 'Scheduled delivery', 'desc' => 'On a gift card with a customer-chosen amount, the buyer picks the date the code is sent; PRO issues the card and emails it on that day via daily cron.'],
+            'pl' => ['title' => 'Zaplanowana dostawa', 'desc' => 'Na karcie z kwotą wybieraną przez klienta kupujący wskazuje datę wysłania kodu, a PRO wystawia kartę i wysyła e-mail dopiero w tym dniu.'],
         ],
         [
             'en' => ['title' => 'Balance shortcode', 'desc' => 'The [giftcards_balance] shortcode lets recipients check remaining balance after entering their code.'],
