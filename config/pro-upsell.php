@@ -17,10 +17,6 @@ return [
     'sellable'   => true,
     'price_from' => 29,
     'currency'   => 'EUR',
-    'lead'       => [
-        'en' => 'The features below ship in the current PRO release.',
-        'pl' => 'Poniższe funkcje są dostępne w bieżącym wydaniu PRO.',
-    ],
     'features'   => [
         [
             'en' => ['title' => 'Custom amount', 'desc' => 'Let the customer enter a gift-card amount within per-product or store-wide min/max bounds.'],
