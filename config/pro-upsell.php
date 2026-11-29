@@ -32,7 +32,7 @@ return [
         ],
         [
             'en' => ['title' => 'Balance shortcode', 'desc' => 'The [giftcards_balance] shortcode lets recipients check remaining balance after entering their code.'],
-            'pl' => ['title' => 'Shortcode salda', 'desc' => 'Shortcode [giftcards_balance], obdarowany sprawdza pozostałe saldo po wpisaniu kodu.'],
+            'pl' => ['title' => 'Shortcode salda', 'desc' => 'Shortcode [giftcards_balance]: obdarowany wpisuje kod i sprawdza pozostałe saldo.'],
         ],
         [
             'en' => ['title' => 'Redemption history', 'desc' => 'WooCommerce > Gift card lookup, search a code and view partial-redemption history.'],
@@ -40,7 +40,7 @@ return [
         ],
         [
             'en' => ['title' => 'Custom card designs', 'desc' => 'Branded HTML emails with three templates (Classic, Celebration, Minimal), optional accent colour and header banner.'],
-            'pl' => ['title' => 'Własne projekty kart', 'desc' => 'Branded HTML e-maile z trzema szablonami (Classic, Celebration, Minimal), opcjonalnym kolorem i banerem.'],
+            'pl' => ['title' => 'Własne projekty kart', 'desc' => 'E-maile HTML w barwach sklepu z trzema szablonami (Classic, Celebration, Minimal), opcjonalnym kolorem akcentu i banerem w nagłówku.'],
         ],
         [
             'en' => ['title' => 'Bulk generation', 'desc' => 'WooCommerce > Bulk gift cards, issue up to 500 codes per batch and download CSV.'],
@@ -48,11 +48,11 @@ return [
         ],
         [
             'en' => ['title' => 'PDF gift cards', 'desc' => 'Printable PDF attachment on recipient emails with amount, code and shop link.'],
-            'pl' => ['title' => 'Karty PDF', 'desc' => 'Drukowalny załącznik PDF w e-mailu do odbiorcy, kwota, kod i link do sklepu.'],
+            'pl' => ['title' => 'Karty PDF', 'desc' => 'Załącznik PDF do wydruku w e-mailu do odbiorcy: kwota, kod i link do sklepu.'],
         ],
         [
             'en' => ['title' => 'Multi-currency', 'desc' => 'Denomination currency per card; optional checkout guard when cart currency does not match.'],
-            'pl' => ['title' => 'Multi-currency', 'desc' => 'Waluta denominacji na każdej karcie; opcjonalna blokada realizacji przy innej walucie kasy.'],
+            'pl' => ['title' => 'Wiele walut', 'desc' => 'Waluta przypisana do każdej karty; opcjonalna blokada realizacji, gdy waluta koszyka jest inna.'],
         ],
     ],
 ];
