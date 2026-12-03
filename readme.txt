@@ -1,6 +1,6 @@
 === Giftvane - Gift Cards and Store Credit for WooCommerce ===
 Contributors: motylanogha
-Tags: woocommerce, gift card, store credit, gift voucher, coupon code
+Tags: gift card, gift cards, woocommerce gift cards, gift certificates, store credit
 Requires at least: 6.5
 Tested up to: 7.2
 Requires PHP: 8.1
