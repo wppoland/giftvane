@@ -613,3 +613,15 @@ msgstr ""
 #, php-format
 #~ msgid "od %d zł/rok"
 #~ msgstr "od %d zł/rok"
+
+#: src/Service/GiftCardPrivacyService.php:89
+msgid "Gift recipient email"
+msgstr ""
+
+#: src/Service/GiftCardPrivacyService.php:90
+msgid "Gift recipient name"
+msgstr ""
+
+#: src/Service/GiftCardPrivacyService.php:91
+msgid "Gift message"
+msgstr ""

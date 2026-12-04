@@ -2,7 +2,7 @@
 # This file is distributed under the GPL-2.0-or-later.
 msgid ""
 msgstr ""
-"Project-Id-Version: Giftvane - Gift Cards and Store Credit for WooCommerce 1.4.7\n"
+"Project-Id-Version: Giftvane - Gift Cards and Store Credit for WooCommerce 1.4.14\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/giftvane\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -447,4 +447,16 @@ msgstr ""
 #: src/Admin/Settings.php:413
 #, php-format
 msgid "What this plugin stores and sends is described at %s."
+msgstr ""
+
+#: src/Service/GiftCardPrivacyService.php:89
+msgid "Gift recipient email"
+msgstr ""
+
+#: src/Service/GiftCardPrivacyService.php:90
+msgid "Gift recipient name"
+msgstr ""
+
+#: src/Service/GiftCardPrivacyService.php:91
+msgid "Gift message"
 msgstr ""

@@ -4,7 +4,7 @@ Tags: gift card, gift cards, woocommerce gift cards, gift certificates, store cr
 Requires at least: 6.5
 Tested up to: 7.2
 Requires PHP: 8.1
-Stable tag: 1.4.13
+Stable tag: 1.4.14
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -143,11 +143,15 @@ Giftvane is fully translatable and ships the `giftvane.pot` template. Translatio
 
 == Privacy ==
 
-Giftvane stores gift cards (code, balance, recipient email) in its own database table and the buyer's recipient details on the order, and emails the gift card to the recipient through your site's mail setup; it sets no cookies of its own and sends no data to external services.
+Giftvane stores gift cards (code, balance, recipient email) in its own database table and the buyer's recipient details on the order, and emails the gift card to the recipient through your site's mail setup; it sets no cookies of its own and sends no data to external services. The recipient email, name and message are also reachable through the WordPress export and erase tools. Deleting the plugin removes its table and settings but leaves the recipient details saved on the order lines, because they are part of the order record; the erase tool removes them on request.
 
 Full details: [plogins.com/giftvane/privacy/](https://plogins.com/giftvane/privacy/)
 
 == Changelog ==
+
+= 1.4.14 =
+* Fixed: the personal data export and erase tools now also cover the recipient email, name and message saved on the order, not only the gift card table.
+* Fixed: the readme now says the recipient details on orders stay after the plugin is deleted.
 
 = 1.4.13 =
 * Removed an unused field from the PRO notice config that still carried old release wording.
