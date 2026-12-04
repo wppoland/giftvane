@@ -141,6 +141,12 @@ This plugin does not connect to, send data to, or rely on any external service, 
 
 Giftvane is fully translatable and ships the `giftvane.pot` template. Translations are delivered by WordPress.org language packs from translate.wordpress.org, which is where Polish, German and Spanish are being contributed; the package itself carries no compiled translation files.
 
+== Privacy ==
+
+Giftvane stores gift cards (code, balance, recipient email) in its own database table and the buyer's recipient details on the order, and emails the gift card to the recipient through your site's mail setup; it sets no cookies of its own and sends no data to external services.
+
+Full details: [plogins.com/giftvane/privacy/](https://plogins.com/giftvane/privacy/)
+
 == Changelog ==
 
 = 1.4.13 =
