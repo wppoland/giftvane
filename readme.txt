@@ -46,6 +46,8 @@ The code is built and tracked on GitHub. Source and bug reports: [github.com/wpp
 * Works with WooCommerce HPOS (custom order tables).
 * Lets an AI assistant in your admin look up a code's balance and list the codes an order issued, through the WordPress Abilities API on WordPress 6.9 and later. Reading only; it cannot change a balance or issue a code.
 
+Reporting a security issue: email security@wppoland.com, and under our [coordinated disclosure policy](https://plogins.com/security/) we acknowledge reports within 72 hours, assess within 5 working days, and aim to patch or withdraw a confirmed critical issue within 7 days. Security updates are provided for 5 years from the release of each major version.
+
 == Giftvane Pro ==
 
 Giftvane Pro is a separate paid plugin that extends Giftvane.
